@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Desserts By Nancy</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <header class="header">
+       <nav class="navbar">
+
+    <a href="index.html" class="logo">
+        Desserts <span>By Nancy</span>
+    </a>
+
+    <button class="menu-toggle" id="menu-toggle">
+        ☰
+    </button>
+
+    <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="index.html#about">About</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+    </ul>
+
+    <button class="cart-button" id="open-cart">
+        🛍 My Cart
+    </button>
+
+</nav>
+    </header>
+
+
+    <main>
+
+        <section class="page-head">
+            <div class="container">
+                <h1>Our Desserts</h1>
+                <p>Explore our delicious collection of freshly made treats.</p>
+            </div>
+        </section>
+
+
+        <section class="section">
+            <div class="container">
+
+                <div class="toolbar">
+
+                    <div class="chips" id="filters"></div>
+
+                    <div class="toolbar-right">
+
+                        <input
+                            type="search"
+                            id="search"
+                            placeholder="Search desserts..."
+                            aria-label="Search desserts"
+                        >
+
+                        <select id="sort" aria-label="Sort desserts">
+                            <option value="featured">Featured</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="name">Name A–Z</option>
+                        </select>
+
+                    </div>
+
+                </div>
+
+                <p class="result-count" id="result-count"></p>
+
+                <div class="product-grid" id="product-grid"></div>
+
+            </div>
+        </section>
+
+    </main>
+
+<!-- Shopping Cart Drawer -->
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total:</span>
+            <strong id="cart-total">GH₵0.00</strong>
+        </div>
+
+        <button class="checkout-btn" id="checkout-btn">
+            Checkout
+        </button>
+    </div>
+
+</aside>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>
+                &copy; 2026 Desserts By Nancy. All pictures taken from pinterest(school project).
+            </p>
+        </div>
+    </footer>
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/shop.js"></script>
+</body>
+</html>

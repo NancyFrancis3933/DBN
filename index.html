@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Desserts By Nancy | Homemade Treats</title>
+
+    <meta name="description" content="Discover delicious homemade cakes, cupcakes, cookies and pastries at Desserts By Nancy.">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="index.html" class="logo">
+                Desserts <span>By Nancy</span>
+            </a>
+
+<button class="menu-toggle" id="menu-toggle">
+    ☰
+</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+           <button class="cart-button" id="open-cart">
+    🛍 My Cart
+</button>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="hero-subtitle">WELCOME TO DESSERTS BY NANCY</p>
+
+            <h1>
+               A secret spot for<br>
+                those with Sweet tooth.
+            </h1>
+
+            <p class="hero-description">
+                Bringing New york style pasteries to Ghana with our delicious creamy filling. Every new week has new flavors, toppings and filling too..
+            </p>
+
+            <a href="shop.html" class="btn">
+                Explore Our Treats
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+
+        <div class="section-heading">
+            <p class="small-heading">WHAT WE OFFER</p>
+            <h2>Something Sweet for Everyone</h2>
+            <p>Explore some of our delicious homemade treats.</p>
+        </div>
+
+        <div class="category-grid">
+
+            <a href="shop.html" class="category-card">
+                <span>🎂</span>
+                <h3>Cakes</h3>
+            </a>
+
+            <a href="shop.html" class="category-card">
+                <span>🧁</span>
+                <h3>Cupcakes</h3>
+            </a>
+
+            <a href="shop.html" class="category-card">
+                <span>🍪</span>
+                <h3>Cookies</h3>
+            </a>
+
+            <a href="shop.html" class="category-card">
+                <span>🥐</span>
+                <h3>Pastries</h3>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- FEATURED PRODUCTS -->
+    <section class="featured-section">
+
+        <div class="section-heading">
+
+            <p class="small-heading">MADE WITH LOVE</p>
+
+            <h2>Our Featured Treats</h2>
+
+            <p>
+                A selection of our delicious treats,
+                made to make your day sweeter.
+            </p>
+
+        </div>
+
+        <!-- JavaScript displays products here -->
+        <div class="product-grid" id="featured-products">
+
+            <p>Loading our delicious treats...</p>
+
+        </div>
+
+        <div class="view-all">
+            <a href="shop.html" class="btn">
+                View All Products
+            </a>
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+
+        <div class="about-content">
+
+            <p class="small-heading">OUR STORY</p>
+ 
+            <h2>New York-Style Desserts in Ghana </h2>
+
+            <p>
+                DBN (Desserts By Nancy) began as a school project. Nancy, the creator, was originally supposed to be building a website for a company. But in the middle of the project, she couldn’t stop thinking about cookies!
+She decided to take a break and bake some. To her surprise, she loved how they turned out. That little baking moment sparked an idea: why not turn her love for desserts into a business and combine two of her interests — technology and baking?
+And just like that, DBN was born!
+Today, DBN is all about bringing delicious New York-style desserts to Ghana, one sweet treat at a time.
+From everyday cravings to special occasions, we’re here to satisfy your sweet tooth.
+            </p>
+
+            <p>
+                Every treat is made with care, creativity and a love
+                for good food.
+            </p>
+
+            <a href="shop.html" class="btn">
+                Discover Our Menu
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT SECTION -->
+   
+<section class="contact-section" id="contact">
+
+    <div class="section-heading">
+        <p class="small-heading">GET IN TOUCH</p>
+        <h2>Let's Make Your Day Sweeter</h2>
+        <p>
+            Have an occasion coming up or simply craving
+            something delicious? We'd love to hear from you.
+        </p>
+    </div>
+
+    <div class="contact-buttons">
+        <a href="https://wa.me/233204655768" class="contact-button">
+            Call Me
+        </a>
+
+        <a href="mailto:nancyfrancis6160@gmail.com" class="contact-button">
+            Email Me
+        </a>
+    </div>
+
+</section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <h2>Desserts By Nancy</h2>
+
+            <p>Sweet moments, one treat at a time.</p>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <p class="copyright">
+                &copy; 2026 Desserts By Nancy. All rights reserved.
+            </p>
+
+        </div>
+        
+        <!-- Shopping Cart Drawer -->
+<div class="cart-overlay" id="cart-overlay"></div>
+
+<aside class="cart-drawer" id="cart-drawer">
+
+    <div class="cart-header">
+        <h2>Your Cart</h2>
+        <button id="close-cart" aria-label="Close cart">&times;</button>
+    </div>
+
+    <div class="cart-items" id="cart-items">
+        <p>Your cart is empty.</p>
+    </div>
+
+    <div class="cart-footer">
+        <div class="cart-total">
+            <span>Total:</span>
+            <strong id="cart-total">GH₵0.00</strong>
+        </div>
+
+        <button class="checkout-btn" id="checkout-btn">
+            Checkout
+        </button>
+    </div>
+
+</aside>
+
+    </footer>
+
+
+<script src="js/products.js"></script>
+<script src="js/cart.js"></script>
+<script>
+    console.log("Cart.js loaded successfully");
+</script>
+<script src="js/home.js"></script>
+
+</body>
+</html>
